@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="EnglishGo - Kiểm tra 15 phút Unit 1 Greetings." name="description"/>
+<title>EnglishGo - Kiểm tra 15 phút Greetings</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="test-taking-page">
+<main class="test-taking" id="top">
+  <section class="test-taking__screen test-taking__screen--active" data-test-screen="doing" aria-label="Làm bài kiểm tra 15 phút">
+    <header class="test-taking-header">
+      <a class="test-taking-header__back" href="tests.html" aria-label="Quay lại danh sách kiểm tra">
+        <img src="./icons/test15-back.svg" alt=""/>
+      </a>
+      <h1 class="test-taking-header__title">Kiểm tra 15 phút - Greetings</h1>
+      <div class="test-taking-header__actions">
+        <div class="test-taking-timer" aria-label="Đồng hồ đếm ngược 15 phút">
+          <img src="./icons/oclocktime.svg" alt="" />
+          <strong data-test-timer>15:00</strong>
+        </div>
+        <button class="test-taking-submit" type="button" data-open-submit>Nộp bài</button>
+      </div>
+    </header>
+
+    <div class="test-taking__layout">
+      <section class="test-question-card" aria-live="polite">
+        <div class="test-question-card__content" data-question-panel></div>
+        <div class="test-question-card__actions">
+          <button class="test-question-card__button test-question-card__button--prev" type="button" data-prev-question>
+            <img src="./icons/test15-next.svg" alt=""/> Câu trước
+          </button>
+          <button class="test-question-card__button test-question-card__button--next" type="button" data-next-question>
+            Câu tiếp theo <img src="./icons/test15-prev.svg" alt=""/>
+          </button>
+        </div>
+      </section>
+
+      <aside class="test-question-nav" aria-label="Danh sách câu hỏi">
+        <h2 class="test-question-nav__title">Danh sách câu hỏi</h2>
+        <div class="test-question-nav__grid" data-question-nav></div>
+        <div class="test-question-nav__legend">
+          <img src="./icons/decriptions.svg" alt="Mô tả trạng thái" />
+        </div>
+        <div class="test-question-progress" aria-label="Phần trăm hoàn thành">
+          <div class="test-question-progress__track">
+            <span class="test-question-progress__bar" data-test-progress-bar></span>
+          </div>
+          <strong data-test-progress-text>0%</strong>
+        </div>
+        <button class="test-question-nav__draft" type="button">
+          <img src="./icons/test15-draft.svg" alt=""/> Nháp điện tử
+        </button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="test-taking__screen" data-test-screen="result" aria-label="Kết quả bài thi">
+    <header class="site-header">
+      <div class="site-header__inner container">
+        <a aria-label="Về trang chủ EnglishGo" class="brand site-header__brand" href="index.html">
+          <span aria-hidden="true" class="brand__symbol">
+            <img alt="" class="brand__icon" src="./icons/logo-book.svg"/>
+          </span>
+          <span class="brand__name"><span class="brand__name-main">English</span><span class="brand__name-accent">Go</span></span>
+        </a>
+        <nav aria-label="Điều hướng chính" class="main-nav site-header__nav" id="main-navigation-result">
+          <a class="main-nav__link" href="index.html">Trang chủ</a>
+          <a class="main-nav__link" href="lessons.html">Bài học</a>
+          <a class="main-nav__link main-nav__link--active" href="tests.html">Kiểm tra</a>
+          <a class="main-nav__link" href="index.html#contact">Liên hệ</a>
+        </nav>
+        <a class="button button--primary site-header__cta" href="lessons.html">Bắt đầu học</a>
+      </div>
+    </header>
+
+    <div class="test-result container">
+      <div class="test-result__heading">
+        <h1>Kết quả bài thi</h1>
+        <p>Kiểm tra 15 phút - Greetings</p>
+      </div>
+
+      <div class="test-result__summary">
+        <article class="test-result-score-card">
+          <div class="test-result-score-card__circle">
+            <div class="test-result-score-card__score-wrap">
+              <strong data-result-score>0.0</strong><span>/10</span>
+            </div>
+            <small>Điểm</small>
+          </div>
+        </article>
+
+        <div class="test-result-stats">
+          <article class="test-result-stat test-result-stat--correct">
+            <img class="test-result-stat__icon" src="./icons/test15-clock.svg" alt="" />
+            <div class="test-result-stat__content">
+              <span class="test-result-stat__label">Câu đúng</span>
+              <div class="test-result-stat__value-wrap">
+                <strong class="test-result-stat__value" data-result-correct>0</strong>
+                <span class="test-result-stat__total">/15</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-result-stat test-result-stat--wrong">
+            <img class="test-result-stat__icon" src="./icons/test15-submit-clock.svg" alt="" />
+            <div class="test-result-stat__content">
+              <span class="test-result-stat__label">Câu sai</span>
+              <div class="test-result-stat__value-wrap">
+                <strong class="test-result-stat__value" data-result-wrong>0</strong>
+                <span class="test-result-stat__total">/15</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-result-stat test-result-stat--time">
+            <img class="test-result-stat__icon" src="./icons/test15-time-result.svg" alt="" />
+            <div class="test-result-stat__content">
+              <span class="test-result-stat__label">Thời gian làm bài</span>
+              <div class="test-result-stat__value-wrap">
+                <strong class="test-result-stat__value" data-result-time>00:00</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-result-stat test-result-stat--progress">
+            <img class="test-result-stat__icon" src="./icons/test15-goals.svg" alt="" />
+            <div class="test-result-stat__content">
+              <span class="test-result-stat__label">Tỷ lệ đúng</span>
+              <div class="test-result-stat__value-wrap">
+                <strong class="test-result-stat__value" data-result-progress>0%</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <article class="test-result-table-card">
+        <h2>Kết quả theo phần</h2>
+        <div class="test-result-table">
+          <div class="test-result-table__row test-result-table__row--head">
+            <span>Phần</span><span>Số câu</span><span>Câu đúng</span><span>Tỷ lệ đúng</span>
+          </div>
+          <div class="test-result-table__row">
+            <span>Từ vựng chào hỏi</span><span>10</span><span data-result-section-one>0 / 10</span>
+            <span><i style="--result-width:0%" data-result-bar-one></i> <b data-result-percent-one>0%</b></span>
+          </div>
+          <div class="test-result-table__row">
+            <span>Mẫu câu giao tiếp</span><span>5</span><span data-result-section-two>0 / 5</span>
+            <span><i style="--result-width:0%" data-result-bar-two></i> <b data-result-percent-two>0%</b></span>
+          </div>
+        </div>
+      </article>
+
+      <div class="test-result__actions">
+        <a class="test-result__button test-result__button--primary" href="unit-1.html">
+          <img src="./icons/test15-result.svg" alt="" />
+          <span>Xem đáp án</span>
+        </a>
+        <button class="test-result__button" type="button" data-redo-test>
+          <img src="./icons/test15-arrow-result.svg" alt="" />
+          <span>Làm lại bài thi</span>
+        </button>
+        <a class="test-result__button" href="tests.html">
+          <img src="./icons/test15-list.svg" alt="" />
+          <span>Quay lại danh sách</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="test-submit-modal" data-submit-modal aria-hidden="true">
+  <div class="test-submit-modal__backdrop" data-close-submit></div>
+  <section class="test-submit-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="submit-title">
+    <h2 id="submit-title">Xác nhận nộp bài</h2>
+    <p>Bạn có chắc chắn nộp bài không? Kiểm tra lại bài trước khi nộp bài nhé.</p>
+    <div class="test-submit-modal__actions">
+      <button class="test-submit-modal__button test-submit-modal__button--ghost" type="button" data-close-submit>Quay lại</button>
+      <button class="test-submit-modal__button test-submit-modal__button--danger" type="button" data-confirm-submit>Nộp bài</button>
+    </div>
+  </section>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>

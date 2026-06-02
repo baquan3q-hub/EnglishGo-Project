@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="EnglishGo - danh sách bài kiểm tra và đánh giá." name="description" />
+  <title>EnglishGo - Kiểm tra & đánh giá</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <link href="./style.css" rel="stylesheet" />
+</head>
+
+<body data-page="tests">
+  <header class="site-header" id="top">
+    <div class="site-header__inner container">
+      <a aria-label="Về trang chủ EnglishGo" class="brand site-header__brand" href="./index.html#top">
+        <span aria-hidden="true" class="brand__symbol">
+          <img alt="" class="brand__icon" src="./icons/logo-book.svg" />
+        </span>
+        <span class="brand__name"><span class="brand__name-main">English</span><span
+            class="brand__name-accent">Go</span></span>
+      </a>
+      <button aria-controls="main-navigation" aria-expanded="false" aria-label="Mở menu điều hướng"
+        class="site-header__menu-button" type="button">
+        <span class="site-header__menu-line"></span>
+        <span class="site-header__menu-line"></span>
+        <span class="site-header__menu-line"></span>
+      </button>
+      <nav aria-label="Điều hướng chính" class="main-nav site-header__nav" id="main-navigation">
+        <a class="main-nav__link" data-nav-target="top" href="./index.html#top">Trang chủ</a>
+        <a class="main-nav__link" data-nav-target="lessons" href="./lessons.html">Bài học</a>
+        <a class="main-nav__link main-nav__link--active" data-nav-target="tests" href="./tests.html">Kiểm tra</a>
+        <a class="main-nav__link" data-nav-target="contact" href="#contact">Liên hệ</a>
+      </nav>
+      <a class="button button--header site-header__cta" href="./lessons.html">Bắt đầu học</a>
+    </div>
+  </header>
+  <main class="page-content exam-page" id="tests-top">
+    <section class="exam-hero" aria-labelledby="exam-page-title">
+      <div class="exam-hero__inner container">
+        <h1 class="exam-hero__title" id="exam-page-title">Kiểm tra & đánh giá</h1>
+        <label class="exam-search" aria-label="Tìm kiếm bài thi">
+          <img class="exam-search__icon" src="./icons/exam-search.svg" alt="" />
+          <input class="exam-search__input" type="search" placeholder="Tìm kiếm bài thi..." />
+        </label>
+      </div>
+    </section>
+
+    <section class="exam-overview" aria-label="Tổng quan kiểm tra">
+      <div class="exam-overview__inner container">
+        <article class="exam-note-card reveal">
+          <img class="exam-note-card__illustration" src="./icons/exam-clipboard.svg" alt="" />
+          <div class="exam-note-card__content">
+            <h2 class="exam-note-card__title">Lưu ý trước khi làm bài</h2>
+            <ul class="exam-note-card__list">
+              <li class="exam-note-card__item"><i class="fa-solid fa-wifi" aria-hidden="true"></i><span>Đảm bảo kết nối
+                  Internet ổn định trong suốt quá trình làm bài</span></li>
+              <li class="exam-note-card__item"><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Không mở tab
+                  mới hoặc thoát khỏi bài thi đang làm bài</span></li>
+              <li class="exam-note-card__item"><i class="fa-solid fa-heart" aria-hidden="true"></i><span>Chuẩn bị tinh
+                  thần thoải mái trước khi làm bài.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <aside class="exam-summary-card reveal" aria-labelledby="exam-summary-title">
+          <h2 class="exam-summary-card__title" id="exam-summary-title"><i class="fa-solid fa-bullseye"
+              aria-hidden="true"></i> Tổng quan</h2>
+          <div class="exam-summary-card__body">
+            <div class="exam-summary-card__row">
+              <span class="exam-summary-card__label"><img src="./icons/exam-book-blue.svg" alt="" /> Số bài đã
+                làm</span>
+              <strong class="exam-summary-card__value exam-summary-card__value--blue">1</strong>
+            </div>
+            <div class="exam-summary-card__row">
+              <span class="exam-summary-card__label"><img src="./icons/exam-star.svg" alt="" /> Điểm trung bình</span>
+              <strong class="exam-summary-card__value exam-summary-card__value--green">9</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="exam-list-section" aria-label="Danh sách bài kiểm tra">
+      <div class="exam-list container">
+        <article class="exam-card reveal" data-exam-title="Kiểm tra 15 phút - Greetings"
+          data-search="kiem tra 15 phut greetings greeting chao hoi gioi thieu ban than suc khoe trac nghiem san sang 15 cau hoi">
+          <img class="exam-card__image" src="./images/test-greetings.png" alt="Hai học sinh chào nhau" />
+          <div class="exam-card__content">
+            <div class="exam-card__heading-row">
+              <h2 class="exam-card__title">Kiểm tra 15 phút - Greetings</h2>
+              <span class="exam-card__status exam-card__status--ready">Sẵn sàng</span>
+            </div>
+            <div class="exam-card__meta">
+              <span><img src="./icons/akar-icons_book.svg" alt="" />15 câu hỏi</span>
+              <span><img src="./icons/exam-time.svg" alt="" />15 phút</span>
+              <span><img src="./icons/exam-pen.svg" alt="" />Trắc nghiệm</span>
+            </div>
+            <p class="exam-card__description">Nội dung: Từ vựng và mẫu câu chào hỏi, giới thiệu bản thân và hỏi thăm sức
+              khỏe.</p>
+          </div>
+          <div class="exam-card__action-area">
+            <a class="exam-card__button exam-card__button--primary" href="test-15-greetings.html"><i
+                class="fa-solid fa-play" aria-hidden="true"></i> Vào kiểm tra</a>
+          </div>
+        </article>
+
+        <article class="exam-card reveal" data-exam-title="Kiểm tra 45 phút - Family"
+          data-search="kiem tra 45 phut family gia dinh nguoi than mo ta than quen trac nghiem sap dien ra 40 cau hoi">
+          <img class="exam-card__image" src="./images/test-family.png" alt="Gia đình đứng trước sân nhà" />
+          <div class="exam-card__content">
+            <div class="exam-card__heading-row">
+              <h2 class="exam-card__title">Kiểm tra 45 phút - Family</h2>
+              <span class="exam-card__status exam-card__status--soon">Sắp diễn ra</span>
+            </div>
+            <div class="exam-card__meta">
+              <span><img src="./icons/akar-icons_book.svg" alt="" />40 câu hỏi</span>
+              <span><img src="./icons/exam-time.svg" alt="" />45 phút</span>
+              <span><img src="./icons/exam-pen.svg" alt="" />Trắc nghiệm</span>
+            </div>
+            <p class="exam-card__description">Nội dung: Luyện tập mẫu câu giới thiệu gia đình và mô tả người thân quen.
+            </p>
+          </div>
+          <div class="exam-card__action-area">
+            <div class="exam-schedule-box">
+              <div class="exam-schedule-box__row"><img src="./icons/exam-date.svg" alt="" /><span>Diễn ra vào</span>
+              </div>
+              <p>Thứ 4, 03/06/2026</p>
+              <strong>8:00</strong>
+            </div>
+            <a class="exam-card__button exam-card__button--outline" href="#top"><img src="./icons/exam-notification.svg"
+                alt="" /> Nhắc tôi</a>
+          </div>
+        </article>
+
+        <article class="exam-card reveal" data-exam-title="Kiểm tra 15 phút - School"
+          data-search="kiem tra 15 phut school truong hoc do dung hoc tap trac nghiem da hoan thanh 15 cau hoi">
+          <img class="exam-card__image" src="./images/test-school.png" alt="Học sinh trong lớp học" />
+          <div class="exam-card__content">
+            <div class="exam-card__heading-row">
+              <h2 class="exam-card__title">Kiểm tra 15 phút - School</h2>
+              <span class="exam-card__status exam-card__status--completed">Đã hoàn thành</span>
+            </div>
+            <div class="exam-card__meta">
+              <span><img src="./icons/akar-icons_book.svg" alt="" />15 câu hỏi</span>
+              <span><img src="./icons/exam-time.svg" alt="" />15 phút</span>
+              <span><img src="./icons/exam-pen.svg" alt="" />Trắc nghiệm</span>
+            </div>
+            <p class="exam-card__description">Nội dung: Từ vựng và mẫu câu trong trường học, về đồ dùng học tập.</p>
+          </div>
+          <div class="exam-card__action-area">
+            <div class="exam-score-box">
+              <span>Điểm số</span>
+              <strong>9</strong>
+              <p>Hoàn thành: 18/05/2026</p>
+            </div>
+            <a class="exam-card__button exam-card__button--outline" href="#top"><img src="./icons/exam-chart.svg"
+                alt="" /> Xem kết quả</a>
+          </div>
+        </article>
+      </div>
+
+      <nav class="exam-pagination reveal" aria-label="Phân trang bài kiểm tra">
+        <a aria-label="Trang trước" class="exam-pagination__button exam-pagination__button--arrow"
+          href="#tests-top"><img alt="" src="./icons/icon-prev.svg" /></a>
+        <a aria-current="page" class="exam-pagination__button exam-pagination__button--active" href="#tests-top">1</a>
+        <a class="exam-pagination__button" href="#tests-top">2</a>
+        <a class="exam-pagination__button" href="#tests-top">3</a>
+        <a aria-label="Trang sau" class="exam-pagination__button exam-pagination__button--arrow" href="#tests-top"><img
+            alt="" src="./icons/icon-next.svg" /></a>
+      </nav>
+    </section>
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="site-footer__inner container reveal">
+      <div class="site-footer__column site-footer__column--brand">
+        <a aria-label="Về trang chủ EnglishGo" class="brand site-footer__brand" href="./index.html#top">
+          <span aria-hidden="true" class="brand__symbol"><img alt="" class="brand__icon"
+              src="./icons/logo-book.svg" /></span>
+          <span class="brand__name"><span class="brand__name-main">English</span><span
+              class="brand__name-accent">Go</span></span>
+        </a>
+        <p class="site-footer__slogan">Học tiếng Anh dễ hiểu, tiến bộ mỗi ngày</p>
+        <div aria-label="Liên kết mạng xã hội" class="site-footer__socials">
+          <a aria-label="Website" class="site-footer__social-link" href="./index.html#top"><img alt=""
+              src="./icons/footer-web.svg" /></a>
+          <a aria-label="Email" class="site-footer__social-link" href="mailto:support@englishgo.com"><img alt=""
+              src="./icons/footer-email.svg" /></a>
+          <a aria-label="RSS" class="site-footer__social-link" href="./index.html#top"><img alt=""
+              src="./icons/footer-rss.svg" /></a>
+        </div>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__title">Khám phá</h2>
+        <a class="site-footer__link" href="./index.html#top">Trang chủ</a>
+        <a class="site-footer__link" href="./lessons.html">Bài học</a>
+        <a class="site-footer__link" href="./tests.html">Kiểm tra</a>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__title">Hỗ trợ</h2>
+        <a class="site-footer__link" href="./index.html#top">Hướng dẫn sử dụng</a>
+        <a class="site-footer__link" href="./index.html#top">Câu hỏi thường gặp</a>
+        <a class="site-footer__link" href="./index.html#top">Chính sách bảo mật</a>
+      </div>
+      <div class="site-footer__column">
+        <h2 class="site-footer__title">Liên hệ</h2>
+        <a class="site-footer__link" href="mailto:support@englishgo.com">support@englishgo.com</a>
+        <a class="site-footer__link" href="tel:0999999999">0999999999</a>
+        <span class="site-footer__link">24/7</span>
+      </div>
+    </div>
+    <div class="site-footer__bottom container">
+      <p class="site-footer__copyright">© 2026 EnglishGO. The Digital Curator Experience.</p>
+      <div aria-label="Ngôn ngữ và khu vực" class="site-footer__language-links">
+        <a href="./index.html#top">Vietnam</a>
+        <a href="./index.html#top">English</a>
+      </div>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="Danh sách bài học tiếng Anh của EnglishGo." name="description" />
+    <title>EnglishGo - Bài học</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+    <link href="./style.css" rel="stylesheet" />
+</head>
+
+<body data-page="lessons">
+    <header class="site-header" id="top">
+        <div class="site-header__inner container">
+            <a aria-label="Về trang chủ EnglishGo" class="brand site-header__brand" href="./index.html#top">
+                <span aria-hidden="true" class="brand__symbol">
+                    <img alt="" class="brand__icon" src="./icons/logo-book.svg" />
+                </span>
+                <span class="brand__name"><span class="brand__name-main">English</span><span
+                        class="brand__name-accent">Go</span></span>
+            </a>
+            <button aria-controls="main-navigation" aria-expanded="false" aria-label="Mở menu điều hướng"
+                class="site-header__menu-button" type="button">
+                <span class="site-header__menu-line"></span>
+                <span class="site-header__menu-line"></span>
+                <span class="site-header__menu-line"></span>
+            </button>
+            <nav aria-label="Điều hướng chính" class="main-nav site-header__nav" id="main-navigation">
+                <a class="main-nav__link" data-nav-target="top" href="./index.html#top">Trang chủ</a>
+                <a class="main-nav__link main-nav__link--active" data-nav-target="lessons" href="./lessons.html">Bài
+                    học</a>
+                <a class="main-nav__link" data-nav-target="tests" href="./tests.html">Kiểm tra</a>
+                <a class="main-nav__link" data-nav-target="contact" href="#contact">Liên hệ</a>
+            </nav>
+            <a class="button button--header site-header__cta" href="#lesson-list">Bắt đầu học</a>
+        </div>
+    </header>
+    <main class="lesson-page__main" id="lessons">
+        <section aria-labelledby="lesson-browser-title" class="lesson-browser" id="lesson-list">
+            <div class="lesson-browser__inner container">
+                <h1 class="visually-hidden" id="lesson-browser-title">Danh sách bài học EnglishGo</h1>
+                <div class="lesson-browser__toolbar reveal">
+                    <div aria-label="Lọc bài học theo trạng thái" class="lesson-filter">
+                        <button class="lesson-filter__button lesson-filter__button--active" data-filter="all"
+                            type="button">Tất cả</button>
+                        <button class="lesson-filter__button" data-filter="not-started" type="button">Chưa học</button>
+                        <button class="lesson-filter__button" data-filter="learning" type="button">Đang học</button>
+                        <button class="lesson-filter__button" data-filter="completed" type="button">Đã học</button>
+                    </div>
+                    <form aria-label="Tìm kiếm bài học" class="lesson-search" role="search">
+                        <label class="visually-hidden" for="lesson-search-input">Tìm kiếm bài học</label>
+                        <i aria-hidden="true" class="fa-solid fa-magnifying-glass lesson-search__icon"></i>
+                        <input autocomplete="off" class="lesson-search__input" id="lesson-search-input"
+                            placeholder="Tìm kiếm bài học..." type="search" />
+                    </form>
+                </div>
+                <div aria-live="polite" class="lesson-grid">
+                    <article class="course-card reveal" data-status="learning" data-title="greetings">
+                        <img alt="Hai học sinh chào nhau bằng tiếng Anh" class="course-card__image"
+                            src="./images/lesson-list-greetings.png" />
+                        <div class="course-card__content">
+                            <div class="course-card__badges">
+                                <span class="course-card__unit course-card__unit--blue">Unit 1</span>
+                                <span class="course-card__status course-card__status--learning">Đang học</span>
+                            </div>
+                            <h2 class="course-card__title">Greetings</h2>
+                            <p class="course-card__description">Học cách chào hỏi và giới thiệu bản thân bằng tiếng Anh.
+                            </p>
+                            <a aria-label="Xem bài học Greetings" class="course-card__button" href="./unit-1.html">Xem
+                                bài học <i aria-hidden="true" class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+                    <article class="course-card reveal" data-status="not-started" data-title="my family">
+                        <img alt="Gia đình đứng cùng nhau trước sân nhà" class="course-card__image"
+                            src="./images/lesson-list-family.png" />
+                        <div class="course-card__content">
+                            <div class="course-card__badges">
+                                <span class="course-card__unit course-card__unit--green">Unit 2</span>
+                                <span class="course-card__status course-card__status--not-started">Chưa học</span>
+                            </div>
+                            <h2 class="course-card__title">My Family</h2>
+                            <p class="course-card__description">Giới thiệu về gia đình và các thành viên trong gia đình.
+                            </p>
+                            <a aria-label="Xem bài học My Family" class="course-card__button" href="#top">Xem bài học <i
+                                    aria-hidden="true" class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+                    <article class="course-card reveal" data-status="completed" data-title="school">
+                        <img alt="Học sinh trong lớp học đang phát biểu" class="course-card__image"
+                            src="./images/lesson-list-school.png" />
+                        <div class="course-card__content">
+                            <div class="course-card__badges">
+                                <span class="course-card__unit course-card__unit--orange">Unit 3</span>
+                                <span class="course-card__status course-card__status--completed">Đã học</span>
+                            </div>
+                            <h2 class="course-card__title">School</h2>
+                            <p class="course-card__description">Từ vựng về mẫu câu trường học, từ vựng, đồ dùng học tập.
+                            </p>
+                            <a aria-label="Xem bài học School" class="course-card__button" href="#top">Xem bài học <i
+                                    aria-hidden="true" class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+                    <article class="course-card reveal" data-status="learning" data-title="daily activities">
+                        <img alt="Học sinh đọc sách tại bàn học" class="course-card__image"
+                            src="./images/lesson-list-daily.png" />
+                        <div class="course-card__content">
+                            <div class="course-card__badges">
+                                <span class="course-card__unit course-card__unit--purple">Unit 4</span>
+                                <span class="course-card__status course-card__status--learning">Đang học</span>
+                            </div>
+                            <h2 class="course-card__title">Daily Activities</h2>
+                            <p class="course-card__description">Luyện nói các hoạt động thường ngày của bản thân.</p>
+                            <a aria-label="Xem bài học Daily Activities" class="course-card__button" href="#top">Xem bài
+                                học <i aria-hidden="true" class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+                    <article class="course-card reveal" data-status="learning" data-title="food and drinks">
+                        <img alt="Các món ăn và đồ uống trên bàn" class="course-card__image"
+                            src="./images/lesson-list-food.png" />
+                        <div class="course-card__content">
+                            <div class="course-card__badges">
+                                <span class="course-card__unit course-card__unit--red">Unit 5</span>
+                                <span class="course-card__status course-card__status--learning">Đang học</span>
+                            </div>
+                            <h2 class="course-card__title">Food & Drinks</h2>
+                            <p class="course-card__description">Từ vựng món ăn, đồ ăn, thói quen ăn uống lành mạnh.</p>
+                            <a aria-label="Xem bài học Food and Drinks" class="course-card__button" href="#top">Xem bài
+                                học <i aria-hidden="true" class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+                    <article class="course-card reveal" data-status="learning" data-title="hobbies">
+                        <img alt="Học sinh chơi đàn guitar trong phòng" class="course-card__image"
+                            src="./images/lesson-list-hobbies.png" />
+                        <div class="course-card__content">
+                            <div class="course-card__badges">
+                                <span class="course-card__unit course-card__unit--cyan">Unit 6</span>
+                                <span class="course-card__status course-card__status--learning">Đang học</span>
+                            </div>
+                            <h2 class="course-card__title">Hobbies</h2>
+                            <p class="course-card__description">Sở thích và hoạt động giải trí trong thời gian rảnh.</p>
+                            <a aria-label="Xem bài học Hobbies" class="course-card__button" href="#top">Xem bài học <i
+                                    aria-hidden="true" class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <p class="lesson-browser__empty" hidden="">Không tìm thấy bài học phù hợp.</p>
+                <nav aria-label="Phân trang bài học" class="lesson-pagination reveal">
+                    <a aria-label="Trang trước" class="lesson-pagination__button lesson-pagination__button--arrow"
+                        href="#lesson-list"><img alt="" src="./icons/icon-prev.svg" /></a>
+                    <a aria-current="page" class="lesson-pagination__button lesson-pagination__button--active"
+                        href="#lesson-list">1</a>
+                    <a class="lesson-pagination__button" href="#lesson-list">2</a>
+                    <a class="lesson-pagination__button" href="#lesson-list">3</a>
+                    <a aria-label="Trang sau" class="lesson-pagination__button lesson-pagination__button--arrow"
+                        href="#lesson-list"><img alt="" src="./icons/icon-next.svg" /></a>
+                </nav>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer" id="contact">
+        <div class="site-footer__inner container reveal">
+            <div class="site-footer__column site-footer__column--brand">
+                <a aria-label="Về trang chủ EnglishGo" class="brand site-footer__brand" href="./index.html#top">
+                    <span aria-hidden="true" class="brand__symbol"><img alt="" class="brand__icon"
+                            src="./icons/logo-book.svg" /></span>
+                    <span class="brand__name"><span class="brand__name-main">English</span><span
+                            class="brand__name-accent">Go</span></span>
+                </a>
+                <p class="site-footer__slogan">Học tiếng Anh dễ hiểu, tiến bộ mỗi ngày</p>
+                <div aria-label="Liên kết mạng xã hội" class="site-footer__socials">
+                    <a aria-label="Website" class="site-footer__social-link" href="./index.html#top"><img alt=""
+                            src="./icons/footer-web.svg" /></a>
+                    <a aria-label="Email" class="site-footer__social-link" href="mailto:support@englishgo.com"><img
+                            alt="" src="./icons/footer-email.svg" /></a>
+                    <a aria-label="RSS" class="site-footer__social-link" href="./index.html#top"><img alt=""
+                            src="./icons/footer-rss.svg" /></a>
+                </div>
+            </div>
+            <div class="site-footer__column">
+                <h2 class="site-footer__title">Khám phá</h2>
+                <a class="site-footer__link" href="./index.html#top">Trang chủ</a>
+                <a class="site-footer__link" href="./lessons.html">Bài học</a>
+                <a class="site-footer__link" href="./tests.html">Kiểm tra</a>
+            </div>
+            <div class="site-footer__column">
+                <h2 class="site-footer__title">Hỗ trợ</h2>
+                <a class="site-footer__link" href="#top">Hướng dẫn sử dụng</a>
+                <a class="site-footer__link" href="#top">Câu hỏi thường gặp</a>
+                <a class="site-footer__link" href="#top">Chính sách bảo mật</a>
+            </div>
+            <div class="site-footer__column">
+                <h2 class="site-footer__title">Liên hệ</h2>
+                <a class="site-footer__link" href="mailto:support@englishgo.com">support@englishgo.com</a>
+                <a class="site-footer__link" href="tel:0999999999">0999999999</a>
+                <span class="site-footer__link">24/7</span>
+            </div>
+        </div>
+        <div class="site-footer__bottom container">
+            <p class="site-footer__copyright">© 2026 EnglishGO. The Digital Curator Experience.</p>
+            <div aria-label="Ngôn ngữ và khu vực" class="site-footer__language-links">
+                <a href="#top">Vietnam</a>
+                <a href="#top">English</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>
